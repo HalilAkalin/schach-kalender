@@ -3,57 +3,58 @@ VERSION:2.0
 PRODID:-//Mein Schach-Kalender//
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] FIDE World Chess Championship 2026
-DTSTART:20261130T140000
-DESCRIPTION:Nächste Runde: 6 партий
+DTSTART:20261202T140000
+DESCRIPTION:Nächste Runde: Game 7
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] London Chess Classic 2026: Masters
-DTSTART:20261201T160000
-DESCRIPTION:Nächste Runde: Раунд 6
+DTSTART:20261202T160000
+DESCRIPTION:Nächste Runde: Round 7
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] 2026 Chinese Chess League Division A | Finals
-DTSTART:20261201T061500
-DESCRIPTION:Nächste Runde: Финалы | 3 партий
+DTSTART:20261202T061500
+DESCRIPTION:Nächste Runde: Finals | Game 4
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] 5th International President Cup Uzbekistan 2026 | Ma
  sters
-DTSTART:20261201T084500
-DESCRIPTION:Nächste Runde: Раунд 4
+DTSTART:20261202T084500
+DESCRIPTION:Nächste Runde: Round 5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] Kazakhstan Chess Cup 2026 — Finals | Open
-DTSTART:20261201T094500
-DESCRIPTION:Nächste Runde: Раунд 1
+DTSTART:20261202T101500
+DESCRIPTION:Nächste Runde: Round 2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Top-Turnier] Campionato Italiano 2026 | Assoluto
+DTSTART:20261202T140000
+DESCRIPTION:Nächste Runde: Ottavi Round 2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Top-Turnier] FIDE Freestyle Chess World Championship 2027 - Quali
+ fier | KO 1
+DTSTART:20261202T163000
+DESCRIPTION:Nächste Runde: Quarterfinals
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] 101 Final Campeonato Argentino Superior (Argentine C
  hampionship)
 DTSTART:20261202T180000
-DESCRIPTION:Nächste Runde: Раунд 1
+DESCRIPTION:Nächste Runde: Round 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] European Rapid & Blitz Chess & Fischer Random Champi
  onships 2026 | Rapid
 DTSTART:20261205T143000
-DESCRIPTION:Nächste Runde: Раунд 1
+DESCRIPTION:Nächste Runde: Round 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] XXII Juegos Deportivos Nacionales Juveniles Venezuel
  a 2026 | Clásico Absoluto
-DTSTART:20261130T131500
-DESCRIPTION:Nächste Runde: Раунд 1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Top-Turnier] TCEC GPU Competition 1
-DTSTART:20261130T122958
-DESCRIPTION:Nächste Runde: Раунд 12
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Top-Turnier] Group A - Open
-DTSTART:20261130T154500
-DESCRIPTION:Nächste Runde: Раунд 4
+DTSTART:20261201T201500
+DESCRIPTION:Nächste Runde: Round 4
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Extern] Sinquefield Cup 2026
