@@ -3,46 +3,41 @@ VERSION:2.0
 PRODID:-//Mein Schach-Kalender//
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] FIDE World Chess Championship 2026
-DTSTART:20261202T140000
-DESCRIPTION:Nächste Runde: Game 7
+DTSTART:20261203T140000
+DESCRIPTION:Nächste Runde: Game 8
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] London Chess Classic 2026: Masters
-DTSTART:20261202T160000
-DESCRIPTION:Nächste Runde: Round 7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Top-Turnier] 2026 Chinese Chess League Division A | Finals
-DTSTART:20261202T061500
-DESCRIPTION:Nächste Runde: Finals | Game 4
+DTSTART:20261203T160000
+DESCRIPTION:Nächste Runde: Round 8
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] 5th International President Cup Uzbekistan 2026 | Ma
  sters
-DTSTART:20261202T084500
-DESCRIPTION:Nächste Runde: Round 5
+DTSTART:20261203T084500
+DESCRIPTION:Nächste Runde: Round 6
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] Kazakhstan Chess Cup 2026 — Finals | Open
-DTSTART:20261202T101500
-DESCRIPTION:Nächste Runde: Round 2
+DTSTART:20261203T101500
+DESCRIPTION:Nächste Runde: Round 3
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] Campionato Italiano 2026 | Assoluto
-DTSTART:20261202T140000
-DESCRIPTION:Nächste Runde: Ottavi Round 2
+DTSTART:20261203T140000
+DESCRIPTION:Nächste Runde: Ottavi Spareggi
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] FIDE Freestyle Chess World Championship 2027 - Quali
  fier | KO 1
-DTSTART:20261202T163000
-DESCRIPTION:Nächste Runde: Quarterfinals
+DTSTART:20261203T150000
+DESCRIPTION:Nächste Runde: Semifinals
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] 101 Final Campeonato Argentino Superior (Argentine C
  hampionship)
-DTSTART:20261202T180000
-DESCRIPTION:Nächste Runde: Round 1
+DTSTART:20261204T003000
+DESCRIPTION:Nächste Runde: Round 2
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] European Rapid & Blitz Chess & Fischer Random Champi
@@ -51,9 +46,14 @@ DTSTART:20261205T143000
 DESCRIPTION:Nächste Runde: Round 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Top-Turnier] XXII Juegos Deportivos Nacionales Juveniles Venezuel
- a 2026 | Clásico Absoluto
-DTSTART:20261201T201500
+SUMMARY:[Top-Turnier] TCEC GPU Competition 1
+DTSTART:20261203T020848
+DESCRIPTION:Nächste Runde: Round 22
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Top-Turnier] 52nd Indian National Women’s Chess Championship 20
+ 26
+DTSTART:20261203T044500
 DESCRIPTION:Nächste Runde: Round 4
 END:VEVENT
 BEGIN:VEVENT
