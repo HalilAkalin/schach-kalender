@@ -3,41 +3,35 @@ VERSION:2.0
 PRODID:-//Mein Schach-Kalender//
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] FIDE World Chess Championship 2026
-DTSTART:20261203T140000
-DESCRIPTION:Nächste Runde: Game 8
+DTSTART:20261204T140000
+DESCRIPTION:Nächste Runde: Game 9
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] London Chess Classic 2026: Masters
-DTSTART:20261203T160000
-DESCRIPTION:Nächste Runde: Round 8
+DTSTART:20261204T160000
+DESCRIPTION:Nächste Runde: Round 9
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] 5th International President Cup Uzbekistan 2026 | Ma
  sters
-DTSTART:20261203T084500
-DESCRIPTION:Nächste Runde: Round 6
+DTSTART:20261204T084500
+DESCRIPTION:Nächste Runde: Round 7
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] Kazakhstan Chess Cup 2026 — Finals | Open
-DTSTART:20261203T101500
-DESCRIPTION:Nächste Runde: Round 3
+DTSTART:20261204T101500
+DESCRIPTION:Nächste Runde: Round 4
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] Campionato Italiano 2026 | Assoluto
-DTSTART:20261203T140000
-DESCRIPTION:Nächste Runde: Ottavi Spareggi
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Top-Turnier] FIDE Freestyle Chess World Championship 2027 - Quali
- fier | KO 1
-DTSTART:20261203T150000
-DESCRIPTION:Nächste Runde: Semifinals
+DTSTART:20261204T140000
+DESCRIPTION:Nächste Runde: Quarti Round 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] 101 Final Campeonato Argentino Superior (Argentine C
  hampionship)
-DTSTART:20261204T003000
-DESCRIPTION:Nächste Runde: Round 2
+DTSTART:20261204T180000
+DESCRIPTION:Nächste Runde: Round 4
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] European Rapid & Blitz Chess & Fischer Random Champi
@@ -46,15 +40,21 @@ DTSTART:20261205T143000
 DESCRIPTION:Nächste Runde: Round 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Top-Turnier] TCEC GPU Competition 1
-DTSTART:20261203T020848
-DESCRIPTION:Nächste Runde: Round 22
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Top-Turnier] 52nd Indian National Women’s Chess Championship 20
  26
-DTSTART:20261203T044500
-DESCRIPTION:Nächste Runde: Round 4
+DTSTART:20261204T044500
+DESCRIPTION:Nächste Runde: Round 5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Top-Turnier] Kazakhstan Children's Chess Cup Final 2026 | Boys | 
+ Round of 16
+DTSTART:20261204T044500
+DESCRIPTION:Nächste Runde: Game 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Top-Turnier] TCEC GPU Competition 1
+DTSTART:20261204T015112
+DESCRIPTION:Nächste Runde: Round 26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Extern] Sinquefield Cup 2026
