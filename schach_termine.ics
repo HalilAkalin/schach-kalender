@@ -2,36 +2,36 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Mein Schach-Kalender//
 BEGIN:VEVENT
+SUMMARY:[Top-Turnier] London Chess Classic 2026: Super Rapidplay
+DTSTART:20261205T133000
+DESCRIPTION:Nächste Runde: Round 2
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Top-Turnier] FIDE World Chess Championship 2026
-DTSTART:20261204T140000
-DESCRIPTION:Nächste Runde: Game 9
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Top-Turnier] London Chess Classic 2026: Masters
-DTSTART:20261204T160000
-DESCRIPTION:Nächste Runde: Round 9
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Top-Turnier] 5th International President Cup Uzbekistan 2026 | Ma
- sters
-DTSTART:20261204T084500
-DESCRIPTION:Nächste Runde: Round 7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Top-Turnier] Kazakhstan Chess Cup 2026 — Finals | Open
-DTSTART:20261204T101500
-DESCRIPTION:Nächste Runde: Round 4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Top-Turnier] Campionato Italiano 2026 | Assoluto
-DTSTART:20261204T140000
-DESCRIPTION:Nächste Runde: Quarti Round 1
+DTSTART:20261206T140000
+DESCRIPTION:Nächste Runde: Game 10
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] 101 Final Campeonato Argentino Superior (Argentine C
  hampionship)
-DTSTART:20261204T180000
-DESCRIPTION:Nächste Runde: Round 4
+DTSTART:20261205T123000
+DESCRIPTION:Nächste Runde: Round 5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Top-Turnier] Kazakhstan Chess Cup 2026 — Finals | Open
+DTSTART:20261205T101500
+DESCRIPTION:Nächste Runde: Round 5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Top-Turnier] 5th International President Cup Uzbekistan 2026 | Ma
+ sters
+DTSTART:20261205T084500
+DESCRIPTION:Nächste Runde: Round 8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Top-Turnier] Campionato Italiano 2026 | Assoluto
+DTSTART:20261205T140000
+DESCRIPTION:Nächste Runde: Quarti Round 2
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Top-Turnier] European Rapid & Blitz Chess & Fischer Random Champi
@@ -40,21 +40,20 @@ DTSTART:20261205T143000
 DESCRIPTION:Nächste Runde: Round 1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Top-Turnier] 52nd Indian National Women’s Chess Championship 20
- 26
-DTSTART:20261204T044500
-DESCRIPTION:Nächste Runde: Round 5
+SUMMARY:[Top-Turnier] 63rd Indian National Chess Championship 2026
+DTSTART:20261205T100000
+DESCRIPTION:Nächste Runde: Round 7
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Top-Turnier] Kazakhstan Children's Chess Cup Final 2026 | Boys | 
- Round of 16
-DTSTART:20261204T044500
-DESCRIPTION:Nächste Runde: Game 1
+SUMMARY:[Top-Turnier] Group A - Open
+DTSTART:20261205T091500
+DESCRIPTION:Nächste Runde: Round 9
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Top-Turnier] TCEC GPU Competition 1
-DTSTART:20261204T015112
-DESCRIPTION:Nächste Runde: Round 26
+SUMMARY:[Top-Turnier] 2026 Türkiye Satranç Şampiyonası (Turkish Champi
+ onship)
+DTSTART:20261205T111500
+DESCRIPTION:Nächste Runde: Round 1 | Game 2
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Extern] Sinquefield Cup 2026
